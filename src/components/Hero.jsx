@@ -58,7 +58,7 @@ export default function Hero() {
             >
               <div className="grid grid-cols-2 gap-x-5 gap-y-5 sm:grid-cols-4">
                 {[
-                  { value: '6+', label: 'Years of Experience' },
+                  { value: '3+', label: 'Years of Experience' },
                   { value: '50+', label: 'Full-Stack Applications' },
                   { value: '5+', label: 'Countries' },
                   { value: '10x', label: 'Faster with AI Workflows' },
