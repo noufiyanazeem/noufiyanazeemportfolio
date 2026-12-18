@@ -4,12 +4,12 @@ import { Mail, Menu, X } from 'lucide-react'
 import { AnimatePresence } from 'framer-motion'
 
 const navItems = [
-  { name: 'Profile', href: '#about' },
+  { name: 'About Me', href: '#about' },
   { name: 'Experience', href: '#experience' },
-  { name: 'Education', href: '#education' },
+  { name: 'Qualifications', href: '#education' },
   { name: 'Work', href: '#projects' },
   { name: 'Expertise', href: '#skills' },
-  { name: 'Credentials', href: '#certifications' },
+  { name: 'Certifications', href: '#certifications' },
   { name: 'Services', href: '#services' },
 ]
 
