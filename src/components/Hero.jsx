@@ -80,7 +80,7 @@ export default function Hero() {
           >
             <div className="absolute inset-10 rounded-lg bg-blue-500/10 blur-3xl" />
             <div className="relative w-full max-w-[18rem] sm:max-w-[22rem] lg:max-w-none lg:w-[min(32rem,42vw)] aspect-[4/5] overflow-hidden rounded-t-lg border border-blue-400/20 border-b-4 border-b-[#3b82f6] bg-[#111827]">
-              <img src="/p.jpeg" alt="Noufiya Nazeem" className="w-full h-full object-cover object-top grayscale-[15%]" />
+              <img src="/picture.png" alt="Noufiya Nazeem" className="w-full h-full object-cover object-top" />
               <div className="absolute inset-0 bg-gradient-to-t from-[#0d1526] via-transparent to-transparent" />
             </div>
           </motion.div>
